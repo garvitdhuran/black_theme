@@ -1,15 +1,26 @@
 #black_theme_switch {
-    font-size: 20px;
+    font-size: 30px;
     position:fixed;
     top:50px;
     right:50px;
-    border-radius: 1px;
+    border-radius: 50px;
     background: none;
 
+    cursor:pointer;
+    transition: transform 2s;
    
 }
+
 
 .page{
      background-color:#1e1e1e;
     color:#e0e0e0;
 }
+
+/* this is for the black theme  */
+
+#black_theme_switch:hover {
+    transform:scale(1.2);
+
+}
+/* this one is so cool man like srsly this shii is cool it makes he button bigger when i hover over it */
