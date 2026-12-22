@@ -1,6 +1,12 @@
 #black_theme_switch {
-    font-size: 50px;
-    
+    font-size: 20px;
+    position:fixed;
+    top:50px;
+    right:50px;
+    border-radius: 1px;
+    background: none;
+
+   
 }
 
 .page{

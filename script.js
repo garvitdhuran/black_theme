@@ -3,4 +3,20 @@ const button1 = document.getElementById("black_theme_switch");
 
 button1.addEventListener("click", function(){
     document.body.classList.toggle("page");
+    if (document.body.classList.contains("page")) {
+    button1.textContent = "🌙"
+}
+else {
+    button1.textContent = "☀️"
+}
 }); 
+
+// this is the most important line of code, 
+// what it does is, it activates from when you click button1 which is the button and what it does is change the layout of body to "page" which is the dark mode we have made
+
+if (document.body.classList.contains("page")) {
+    button1.textContent = "🌙"
+}
+else {
+    button1.textContent = "☀️"
+};
