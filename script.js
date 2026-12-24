@@ -1,13 +1,19 @@
 const button1 = document.getElementById("black_theme_switch");
 // alr here we have selected the button i made and gave it a name button1 in js for easier access 
 
+
+const music = document.getElementById("spacemusic");
+
 button1.addEventListener("click", function () {
     document.body.classList.toggle("page");
     if (document.body.classList.contains("page")) {
         button1.textContent = "🌙"
+        music.play();
+
     }
     else {
         button1.textContent = "☀️"
+        music.pause();
     }
 });
 
