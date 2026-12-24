@@ -24,3 +24,33 @@
 
 }
 /* this one is so cool man like srsly this shii is cool it makes he button bigger when i hover over it */
+
+
+
+#headerr {
+    padding: 15px;
+    /* background-color:peachpuff; */
+    text-align: center;
+    border-radius: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.sscard {
+    max-width: 750px;
+    max-height: 600px;
+
+
+    border-radius: 20px;
+    padding: 20px;
+    margin: 0 auto;
+
+}
+
+.sscard img { width: 100%; }
+
+.sscard:hover {
+    transform:scale(1.2);
+
+}
+
