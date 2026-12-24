@@ -44,13 +44,14 @@
     border-radius: 20px;
     padding: 20px;
     margin: 0 auto;
+    transition:transform 0.2s;
 
 }
 
 .sscard img { width: 100%; }
 
 .sscard:hover {
-    transform:scale(1.2);
+    transform:scale(1.3);
 
 }
 
